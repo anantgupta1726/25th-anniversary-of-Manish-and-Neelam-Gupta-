@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>25th Wedding Anniversary</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background-image:url('background.png');
+  background-repeat:no-repeat;
+  background-position:center;
+  background-size:cover;
+  background-attachment:fixed;
+}
+
+/* HEADER */
+.header{
+  text-align:center;
+  padding:50px 15px;
+}
+
+.header h1{
+  font-family:'Playfair Display',serif;
+  color:#b38a00;
+  font-size:clamp(32px,5vw,52px);
+}
+
+.header h2{
+  margin-top:10px;
+  font-size:clamp(18px,3.5vw,26px);
+  color:#333;
+}
+
+.header p{
+  margin-top:8px;
+  font-size:15px;
+  color:#555;
+}
+
+/* SECTION CARD */
+.section{
+  max-width:1000px;
+  margin:30px auto;
+  background:rgba(255,255,245,0.95);
+  border-radius:22px;
+  padding:28px;
+  box-shadow:0 15px 35px rgba(0,0,0,0.18);
+  border:1px solid rgba(212,175,55,0.4);
+}
+
+.section h3{
+  text-align:center;
+  font-family:'Playfair Display',serif;
+  margin-bottom:18px;
+  color:#444;
+}
+
+/* INVITATION */
+.invite-text{
+  text-align:center;
+  line-height:1.8;
+  color:#444;
+}
+
+.invite-box{
+  margin-top:22px;
+  border:2px solid #d4af37;
+  border-radius:18px;
+  padding:24px;
+  text-align:center;
+  background:linear-gradient(135deg,#fffaf0,#fff);
+}
+
+.invite-box h4{
+  color:#b38a00;
+  margin-top:12px;
+}
+
+/* STORY */
+.story-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:22px;
+}
+
+.story-card{
+  text-align:center;
+}
+
+.story-card img{
+  width:100%;
+  height:260px;
+  object-fit:cover;
+  border-radius:18px;
+  border:4px solid #d4af37;
+  background:#eee;
+}
+
+.story-card p{
+  margin-top:10px;
+  font-size:14px;
+  color:#444;
+}
+
+/* MUSIC */
+.music-control{
+  position:fixed;
+  right:15px;
+  bottom:15px;
+  z-index:999;
+}
+
+.music-control button{
+  display:block;
+  margin-bottom:8px;
+  padding:10px 14px;
+  border:none;
+  border-radius:20px;
+  background:#d4af37;
+  color:#fff;
+  font-size:14px;
+  cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <h1>25<sup>th</sup> Wedding Anniversary</h1>
+  <h2>Manish Gupta & Neelam Gupta</h2>
+  <p>Celebrating 25 Years of Togetherness</p>
+</div>
+
+<!-- INVITATION -->
+<div class="section">
+  <h3>Invitation</h3>
+
+  <div class="invite-text">
+    <p>
+      We cordially invite you to celebrate the  
+      25<sup>th</sup> Wedding Anniversary of  
+      Manish Gupta and Neelam Gupta.
+    </p>
+
+    <p style="margin-top:12px;">
+      आप सादर आमंत्रित हैं  
+      25वीं वैवाहिक वर्षगांठ के शुभ अवसर पर।
+    </p>
+  </div>
+
+  <div class="invite-box">
+    <h4>Date</h4>
+    <p>15 February 2026</p>
+
+    <h4>Time</h4>
+    <p>5:00 PM – 6:00 PM</p>
+
+    <h4>Venue</h4>
+    <p>Guru Kripa, Near Galla Mandi, Sitapur</p>
+
+    <p style="margin-top:12px;font-size:13px;">
+      Hosted by Neelam Gupta & Manish Gupta
+    </p>
+  </div>
+</div>
+
+<!-- OUR STORY -->
+<div class="section">
+  <h3>Our Story</h3>
+
+  <div class="story-grid">
+    <div class="story-card">
+      <img src="2001.jpg">
+      <p>2001 – Marriage</p>
+    </div>
+
+    <div class="story-card">
+      <img src="2003.jpg">
+      <p>2003 – Amish Born (First Child)</p>
+    </div>
+
+    <div class="story-card">
+      <img src="2005.jpg">
+      <p>2005 – Anshika Born (Second Child)</p>
+    </div>
+
+    <div class="story-card">
+      <img src="2011.jpg">
+      <p>2011 – Anant Born (Third Child)</p>
+    </div>
+  </div>
+</div>
+
+<!-- MUSIC -->
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="music-control">
+  <button onclick="document.getElementById('bgMusic').play()">🎵 On</button>
+  <button onclick="document.getElementById('bgMusic').pause()">🔇 Off</button>
+</div>
+
+<script>
+window.onload = () => {
+  document.getElementById('bgMusic').play().catch(()=>{});
+};
+</script>
+
+</body>
+</html>
